@@ -1,0 +1,5 @@
+1. Al entrar a http://localhost:3000 me carga la página principal del servidor (la ruta raíz ), muestra el mensaje servidor activo
+
+2. Al entrar a http://localhost:3000/saludo el servidor respondió con un saludo en la pantalla principal "hola comunidad"
+
+3.Al ingresar a http://localhost:3000/mensaje/juan la ruta capturo con éxito el parámetro con el nombre "juan" en la URL y reflejó un mensaje que decía "Hola juan" 

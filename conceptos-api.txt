@@ -1,0 +1,2 @@
+¿Qué hace? recibe un texto enviado por el usuario (el mensaje) lo procesa en el servidor y responde confirmando que llegó bien.
+¿para que sirve en la comunidad? Es ideal para crear un buzón de sugerencias virtual, reportar fallas (como un bache o una farola rota) o para enviar alertas de emergencia de manera más rápida.
